@@ -1,0 +1,6 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+nova_ai_chats.json
